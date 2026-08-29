@@ -1,0 +1,26 @@
+#id1{
+    color:pink;
+
+}
+body{
+    background-color: white;
+}
+.new{
+    font: 1px;
+    color:blue
+
+}
+h3{
+    font-size: large;
+    color:red;
+}   
+img{
+    width: auto;
+    min-height: 10px;
+    min-height: 0cqb;
+    height: 100px;
+}
+table,th,td{
+   
+    border: 1px solid black;
+}

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ES6 Features</title>
+</head>
+
+<body>
+
+<h2>JavaScript ES6 Features</h2>
+
+<p id="result"></p>
+
+<script>
+
+let name = "AAAA";
+const age = 22;
+
+// Arrow Function
+const add = (a, b) => a + b;
+
+// Template Literal
+let message = `My name is ${name}`;
+
+// Destructuring
+let student = {
+    name: "Aneesh",
+    course: "MCA"
+};
+
+let { course } = student;
+
+// Spread Operator
+let numbers = [1, 2, 3];
+let newNumbers = [...numbers, 4, 5];
+
+document.getElementById("result").innerHTML =
+    message + "<br>" +
+    "Age: " + age + "<br>" +
+    "Addition: " + add(10, 20) + "<br>" +
+    "Course: " + course + "<br>" +
+    "Numbers: " + newNumbers;
+
+</script>
+
+</body>
+</html>
